@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR on Demand | Maricarmen Miniza</title>
+  <style>
+    :root {
+      --brand-orange: #ff7b00;
+      --brand-cyan: #00c4ff;
+      --ink: #1f2937;
+      --ink-soft: #4b5563;
+      --card: #f9fafb;
+      --shadow: 0 8px 24px rgba(0,0,0,.08);
+      --radius: 16px;
+    }
+    body { background:#fff; color:var(--ink); font-family:'Inter', Arial, sans-serif; margin:0 }
+    header, section, footer { padding:60px 20px; max-width:1200px; margin:auto }
+
+    /* NAV */
+    nav { display:flex; justify-content:space-between; align-items:center; padding:15px 40px; border-bottom:3px solid var(--brand-orange); background:#fff; position:sticky; top:0; z-index:10 }
+    .logo { display:flex; align-items:center; gap:10px; font-weight:700; color:var(--brand-cyan) }
+    .logo img { height:45px }
+    .nav-links a { color:var(--ink-soft); text-decoration:none; margin:0 12px; font-weight:600; transition:color .2s }
+    .nav-links a:hover { color:var(--brand-orange) }
+
+    /* HERO */
+    .hero { display:flex; align-items:center; justify-content:space-around; flex-wrap:wrap; background:linear-gradient(90deg,#fff 50%, #e6faff 100%) }
+    .hero-text { max-width:550px }
+    .hero-text h1 { font-size:2.6rem; color:var(--brand-orange); margin:0 0 15px }
+    .hero-text p { color:var(--ink-soft); font-size:1.1rem; margin:0 0 25px }
+    .btn-primary { background:var(--brand-cyan); border:none; color:#fff; padding:12px 24px; border-radius:8px; font-weight:700; cursor:pointer; box-shadow:var(--shadow) }
+    .btn-primary:hover { background:var(--brand-orange) }
+    .hero-photo img { border-radius:50%; object-fit:cover; width:320px; height:320px; box-shadow:0 12px 30px rgba(0,0,0,.15); border:5px solid var(--brand-orange); background:radial-gradient(circle at center,#fff 40%, #00c4ff33 100%); transition:transform .3s, box-shadow .3s }
+    .hero-photo img:hover { transform:scale(1.05); box-shadow:0 16px 40px rgba(0,0,0,.2) }
+
+    /* SECTIONS */
+    .section { text-align:center }
+    .section h2 { color:var(--brand-orange); font-size:2rem; margin:0 0 20px }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; margin-top:40px }
+    .card { background:var(--card); border:2px solid var(--brand-cyan); border-radius:var(--radius); padding:20px; text-align:left; box-shadow:var(--shadow) }
+    .card h3 { color:var(--brand-orange); margin-top:0 }
+
+    .sobre-mi { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:40px }
+    .sobre-mi img { border-radius:50%; width:280px; height:280px; object-fit:cover; border:5px solid var(--brand-orange); box-shadow:0 8px 24px rgba(0,0,0,.1) }
+
+    /* CONTACT FORM */
+    .contact-wrap { display:grid; grid-template-columns:1.1fr 1fr; gap:30px; align-items:start }
+    .contact-form { display:grid; gap:12px }
+    .contact-form label { font-weight:600; color:var(--ink) }
+    .contact-form input, .contact-form textarea { padding:12px 14px; border:2px solid var(--brand-cyan); border-radius:10px; font-size:16px; outline:none; background:#fff }
+    .contact-form input:focus, .contact-form textarea:focus { border-color:var(--brand-orange) }
+    .contact-card { background:var(--card); border:2px dashed var(--brand-orange); border-radius:var(--radius); padding:20px }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float { position:fixed; right:18px; bottom:18px; z-index:200; border-radius:999px; background:#25D366; padding:10px; box-shadow:var(--shadow) }
+    .whatsapp-float img { height:38px; width:38px; display:block }
+
+    footer { border-top:3px solid var(--brand-orange); text-align:center; padding:40px 20px; background:#fff }
+    footer a { color:var(--brand-orange); text-decoration:none; font-weight:700 }
+
+    @media (max-width: 900px) {
+      .contact-wrap { grid-template-columns:1fr }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <img src="logo_hr_on_demand.png" alt="Logo HR on Demand" /> HR on Demand
+    </div>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre-mi">Quién soy</a>
+      <a href="#formulario-contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>El crecimiento desordenado tiene un costo oculto.</h1>
+      <p>HR on Demand acerca la dirección de RR.HH. top a las empresas que la necesitan, sin incorporarla en planilla. Modalidades flexibles, con impacto real en cultura, estructura y resultados.</p>
+      <button class="btn-primary" onclick="location.href='#formulario-contacto'">Conversemos</button>
+    </div>
+    <div class="hero-photo">
+      <img src="NARANJA_1.JPG" alt="Maricarmen Miniza - HR on Demand" />
+    </div>
+  </header>
+
+  <section id="servicios" class="section">
+    <h2>Soluciones estratégicas de Gestión Humana</h2>
+    <div class="grid">
+      <div class="card"><h3>Dirección de RRHH As a Service</h3><p>Acompañamiento al CEO, diseño del área y gobierno de personas.</p></div>
+      <div class="card"><h3>Transformación Cultural</h3><p>Propósito, liderazgo y clima para habilitar la estrategia.</p></div>
+      <div class="card"><h3>Gestión Laboral y Sindical</h3><p>Estrategias, cumplimiento y negociación responsable.</p></div>
+      <div class="card"><h3>RRHH para Startups y PYMES</h3><p>Estructura, roles, evaluaciones y primeras políticas.</p></div>
+      <div class="card"><h3>Mejora de Procesos</h3><p>Metodologías ágiles e innovación interna orientadas a resultados.</p></div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section">
+    <div class="sobre-mi">
+      <div>
+        <h2>La experiencia detrás del propósito</h2>
+        <p>+20 años liderando áreas de RRHH en telecomunicaciones, banca, retail, consultoría y educación. Experta en cultura, liderazgo, metodologías ágiles y transformación. “Hoy soy CEO & Founder de mi propia vida y de mi firma. Y desde ahí, ayudo a otros a liderar mejor.”</p>
+      </div>
+      <img src="NARANJA_1.JPG" alt="Maricarmen Miniza" />
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <section id="formulario-contacto" class="section">
+    <h2>Contáctame</h2>
+    <div class="contact-wrap">
+      <form action="https://formspree.io/f/mwkzgpoy" method="POST" class="contact-form">
+        <label>Nombre</label>
+        <input type="text" name="nombre" required>
+        <label>Correo electrónico</label>
+        <input type="email" name="email" required>
+        <label>Mensaje</label>
+        <textarea name="mensaje" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Enviar</button>
+      </form>
+      <div class="contact-card">
+        <p><strong>También puedes escribirme por WhatsApp o correo:</strong></p>
+        <p>📞 <a href="tel:+51952353338">+51 952 353 338</a><br>
+           💬 <a href="https://wa.me/51952353338" target="_blank" rel="noopener">WhatsApp directo</a><br>
+           ✉️ <a href="mailto:mminiza@hrondemand.work">mminiza@hrondemand.work</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/51952353338" class="whatsapp-float" target="_blank" rel="noopener" title="Contáctame por WhatsApp">
+    <img src="whatsapp_icon.png" alt="WhatsApp" />
+  </a>
+
+  <footer id="contacto">
+    <p><strong>HR on Demand</strong> · Dirección Estratégica de RR.HH. por horas o por proyecto</p>
+    <p>📞 <a href="tel:+51952353338">+51 952 353 338</a> · ✉️ <a href="mailto:mminiza@hrondemand.work">mminiza@hrondemand.work</a></p>
+    <p><a href="https://www.linkedin.com/in/mariadelcarmenminiza/" target="_blank">LinkedIn</a></p>
+  </footer>
+</body>
+</html>
